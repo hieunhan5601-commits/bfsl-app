@@ -1,0 +1,297 @@
+{
+  "_ghi_chu": "Bảng tin cập nhật trong game (proto3/scripts/tin_board.gd). Tin mới nhất để đầu; id tin đầu đổi là game tự hiện bảng một lần. Hình 1280 ngang, webp, cạnh tệp này.",
+  "tin": [
+    {
+      "id": "1.0.37",
+      "ngay": "11/12/2026",
+      "the": "CẦU THỦ MỚI",
+      "tieu_de": "Bằng Cổ Tay, người góp mặt đầu tiên",
+      "hinh": "tin/bang-co-tay.webp",
+      "cau_thu_moi": [
+        "c01"
+      ],
+      "dong": [
+        "Bằng Cổ Tay vào chợ Tứ Hùng: Tiền Đạo giá 3, lối đá Nghệ Sĩ, hệ Ngôi Sao. Đây là người chơi đầu tiên gửi ảnh qua mục Góp mặt và được vẽ vào game.",
+        "Tuyệt kỹ Chắc Chắn Vào: gõ đồng hồ trên cổ tay rồi sút, bóng chắc chắn vào lưới, xuyên người chắn, thủ môn không cứu được. Chỉ khoá khung thành mới cản.",
+        "Muốn có mặt trong game như Bằng? Gửi hồ sơ ở mục Góp mặt trên bfsl.bloodflame.app."
+      ]
+    },
+    {
+      "id": "1.0.37",
+      "ngay": "11/12/2026",
+      "the": "TÍNH NĂNG",
+      "tieu_de": "Giao diện pixel mới",
+      "hinh": "tin/giao-dien-pixel.webp",
+      "dong": [
+        "Toàn bộ khung, nút, bảng trong game đổi sang phong cách pixel 16-bit, chất liệu bảng chiến thuật vạch phấn.",
+        "Chữ pixel mới, to và dễ đọc hơn.",
+        "Sân Gầm Cầu vẽ lại kiểu pixel, có đèn pha rọi sáng mặt sân, cầu và phố phía xa mờ như qua ống kính máy quay. Tháng 12 các trận vẫn đá trên sân Giáng Sinh.",
+        "Cột HỆ ĐANG CÓ: hệ chưa kích màu xám, kích càng cao càng sáng, hệ đạt bậc tối đa bốc lửa theo màu hệ."
+      ]
+    },
+    {
+      "id": "1.0.37",
+      "ngay": "11/12/2026",
+      "the": "TÍNH NĂNG",
+      "tieu_de": "Quà mùa Giáng Sinh",
+      "hinh": "tin/qua-mua.webp",
+      "dong": [
+        "Mùa 12/2026 có bộ quà riêng theo bậc cao nhất anh em đạt trong mùa, giữ mãi: Bạc vệt bóng tuyết, Vàng chữ VÀO kẹo gậy, Bạch Kim bóng quả châu, Kim Cương màn ăn mừng hộp quà, Cao Thủ màn ăn mừng xe tuần lộc, Huyền Thoại xe tuần lộc vàng kim.",
+        "Đá ít nhất một ván hạng trong mùa là có huy hiệu mùa cạnh ảnh hồ sơ.",
+        "Mở TỦ ĐỒ ở sảnh Leo Rank để chọn đeo quà mùa hay quà bậc cho từng ô. Chơi phòng thì đối thủ cũng thấy quà của bạn."
+      ]
+    },
+    {
+      "id": "1.0.37",
+      "ngay": "11/12/2026",
+      "the": "SỬA LỖI",
+      "tieu_de": "Các lỗi đã sửa",
+      "hinh": "tin/sua-loi.webp",
+      "dong": [
+        "Hồ sơ, ô Lối đá hay dùng: tên lối dài không còn dính vào cột phần trăm."
+      ]
+    },
+    {
+      "id": "1.0.36",
+      "ngay": "07/12/2026",
+      "the": "SỬA LỖI",
+      "tieu_de": "Cập nhật nhẹ hơn",
+      "hinh": "tin/sua-loi.webp",
+      "dong": [
+        "Từ bản này, mỗi lần cập nhật chỉ tải phần thay đổi, thường vài MB, thay vì tải lại cả gói hơn 100 MB.",
+        "Gói game cũ được dọn khỏi máy ngay sau khi cập nhật, đỡ tốn chỗ trên điện thoại."
+      ]
+    },
+    {
+      "id": "1.0.35",
+      "ngay": "07/12/2026",
+      "the": "SỬA LỖI",
+      "tieu_de": "Vào game nhanh hơn",
+      "hinh": "tin/sua-loi.webp",
+      "dong": [
+        "Gói game nhẹ hơn khoảng 9 MB, hình và tiếng giữ nguyên.",
+        "Lõi game được giữ lại trong máy: các lần cập nhật sau không phải tải lại phần này nữa."
+      ]
+    },
+    {
+      "id": "1.0.34",
+      "ngay": "07/12/2026",
+      "the": "CẦU THỦ MỚI",
+      "tieu_de": "Sáu người mới, ba Huyền Thoại",
+      "hinh": "tin/refund-3-huyen-thoai.webp",
+      "cau_thu_moi": [
+        "r05",
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r06"
+      ],
+      "dong": [
+        "Chợ Tứ Hùng có thêm sáu người: Độ Mít Xi, Răm Bồ, Đi Chíp, Mèo Ủ, Pi Nồ (thủ môn) và Nhím Xù. Chợ lên 48 người.",
+        "Độ Mít Xi, Răm Bồ, Đi Chíp mang chiêu Huyền Thoại: 1 sao dùng tuyệt kỹ, lên 2 sao tuyệt kỹ thành chiêu Huyền Thoại, lên 3 sao thêm Huyết Hoả khi hệ của người đó đang kích.",
+        "Hệ Giang Hồ nay đủ 4 người ở chợ, bật được bậc 4.",
+        "Bấm ô BANNER MỚI ở sảnh lớn để xem bộ chiêu từng người."
+      ]
+    },
+    {
+      "id": "1.0.34",
+      "ngay": "07/12/2026",
+      "the": "TÍNH NĂNG",
+      "tieu_de": "Sảnh lớn Giáng Sinh",
+      "hinh": "tin/sanh-noel.webp",
+      "dong": [
+        "Suốt tháng 12, sảnh lớn khoác áo Giáng Sinh: tuyết rơi và đọng trên mép ô, dây đèn nháy, vòng nguyệt quế.",
+        "Ba ô Cốt Truyện, Giải Tứ Hùng, Phòng Chiếu đổi sang tranh bản Noel."
+      ]
+    },
+    {
+      "id": "1.0.34",
+      "ngay": "07/12/2026",
+      "the": "SỬA LỖI",
+      "tieu_de": "Các lỗi đã sửa",
+      "hinh": "tin/sua-loi.webp",
+      "dong": [
+        "Tên chiêu Huyền Thoại hiện trên sân là tên chiêu riêng của từng người, không còn hiện tên chiêu gốc."
+      ]
+    },
+    {
+      "id": "1.0.33",
+      "ngay": "05/12/2026",
+      "the": "TÍNH NĂNG",
+      "tieu_de": "Sân vận động Giáng Sinh",
+      "hinh": "tin/san-noel.webp",
+      "dong": [
+        "Suốt tháng 12, mọi trận đá trên sân vận động Giáng Sinh: tuyết rơi nhẹ, khán đài giăng đèn, vòng hoa và cây thông.",
+        "Chủ nhà bậc Huyền Thoại vẫn giữ sân vận động riêng của mình."
+      ]
+    },
+    {
+      "id": "1.0.33",
+      "ngay": "05/12/2026",
+      "the": "CÂN BẰNG",
+      "tieu_de": "Máy Tứ Hùng khó hơn, qua mùa không về Đồng",
+      "hinh": "tin/can-bang.webp",
+      "dong": [
+        "Máy ở Giải Tứ Hùng khôn hơn từ bậc Bạc, có thêm tiền và lượt đổi chợ. Máy từ Bạch Kim trở lên được +1 mọi chỉ số.",
+        "Phòng hạng chọn sức máy theo cả bậc cao nhất bạn từng đạt, nên đầu mùa người cũ không còn gặp máy Đồng dễ ăn.",
+        "Từ mùa 1/2027, sang mùa mới bạn chỉ giảm một bậc so với cuối mùa trước (Kim Cương về Bạch Kim III, Cao Thủ về Kim Cương III), không về Đồng như trước. Bỏ một mùa không đá thì giảm thêm một bậc."
+      ]
+    },
+    {
+      "id": "1.0.33",
+      "ngay": "05/12/2026",
+      "the": "SỬA LỖI",
+      "tieu_de": "Các lỗi đã sửa",
+      "hinh": "tin/sua-loi.webp",
+      "dong": [
+        "Chú 3 Chà Cú là Tiền Đạo nên kỹ năng khởi đầu đổi sang Vô Lê (trước là Chọc Khe, kỹ năng chỉ dành cho Tiền Vệ và Hậu Vệ)."
+      ]
+    },
+    {
+      "id": "1.0.32",
+      "ngay": "03/12/2026",
+      "the": "SỬA LỖI",
+      "tieu_de": "Các lỗi đã sửa",
+      "hinh": "tin/sua-loi.webp",
+      "dong": [
+        "Tứ Hùng: đội vừa hết Tinh thần giờ được xem hết trận cuối rồi mới sang bảng xếp hạng. Trước đây trận bị cắt ngang giữa chừng, nhìn như chưa đá xong đã bị loại."
+      ]
+    },
+    {
+      "id": "1.0.31",
+      "ngay": "29/11/2026",
+      "the": "CÂN BẰNG",
+      "tieu_de": "Rafa bớt bá, Hậu Vệ biết phản công",
+      "hinh": "tin/can-bang.webp",
+      "dong": [
+        "Rafa ở Giải Tứ Hùng: Sút -2, Kỹ thuật -1. Sở trường Móc Bóng không còn mạnh lên theo sao.",
+        "Hệ Ngôi Sao ở Giải Tứ Hùng: người nhận đường chuyền được Phối hợp +1 (trước là +2).",
+        "Hậu Vệ đoạt bóng ở Giải Tứ Hùng: pha phản công được Phối hợp +1, Hậu Vệ giá rẻ giờ đáng mua hơn.",
+        "Máy ở rank cao không còn nhiều máu hơn người: ai cũng 100 máu. Bù lại máy mua người và giữ người khôn hơn, nhắm đội mạnh chứ không chỉ nhắm người đắt."
+      ]
+    },
+    {
+      "id": "1.0.31",
+      "ngay": "29/11/2026",
+      "the": "MỚI",
+      "tieu_de": "Nội tại cho 10 cầu thủ không có chiêu",
+      "hinh": "tin/noi-tai.webp",
+      "dong": [
+        "Ở Giải Tứ Hùng, 10 cầu thủ giá rẻ chưa có tuyệt kỹ giờ có nội tại riêng, ghi ngay trên thẻ chi tiết (dòng NỘI TẠI).",
+        "Tư Xích Lô: đoạt bóng, cả đội +2 Nộ. Khoa Thợ Điện: cắt được đường chuyền, cả đội +2 Nộ. Phúc Rửa Xe: sút không vào, cả đội +5 Nộ.",
+        "Sáu Hồ và Vũ Xe Ba Gác đứng chắn cú sút tốt hơn. Bắc Băm Bổ tắc bóng làm người bị tắc mất 5 Nộ.",
+        "Hùng Cà Phê Bệt chuyền khó bị cắt hơn, Út Vé Số có lúc trúng số chuyền đẹp, Tèo Bơm Xe rê qua người thì cú sút kế tiếp mạnh hơn, Dũng Trà Đá sút cú đầu trận mạnh hơn."
+      ]
+    },
+    {
+      "id": "1.0.31",
+      "ngay": "29/11/2026",
+      "the": "SỬA LỖI",
+      "tieu_de": "Các lỗi đã sửa, tối ưu",
+      "hinh": "tin/sua-loi.webp",
+      "dong": [
+        "Bảng tin cập nhật không còn hiện ở màn hình tiêu đề, chỉ hiện khi vào sảnh lớn.",
+        "Từ nay có cầu thủ mới, game hiện khung giới thiệu đầy đủ hệ, tuyệt kỹ, sở trường, kèm nút KHÔNG NHẮC LẠI."
+      ]
+    },
+    {
+      "id": "1.0.29",
+      "ngay": "29/11/2026",
+      "the": "ĐỌC TRƯỚC",
+      "tieu_de": "Bloodflame Super League đang chơi thử (playtest)",
+      "hinh": "tin/playtest.webp",
+      "dong": [
+        "Game đang trong giai đoạn playtest: tụi mình cập nhật liên tục, có ngày vài bản, đổi cả luật chơi lẫn cân bằng.",
+        "Có bản mới thì game hiện nút CẬP NHẬT. Bấm một lần là xong, đội hình, tiền và rank giữ nguyên.",
+        "Bảng tin này tự hiện khi có thay đổi đáng kể. Muốn đọc lại, bấm TIN CẬP NHẬT ở sảnh Giải Tứ Hùng.",
+        "Gặp lỗi hay chỗ khó hiểu, anh em báo tụi mình qua trang bfsl.bloodflame.app nhé."
+      ]
+    },
+    {
+      "id": "1.0.29",
+      "ngay": "29/11/2026",
+      "the": "MỚI",
+      "tieu_de": "Kế hoạch đội dễ thao tác hơn",
+      "hinh": "tin/ke-hoach-2.webp",
+      "dong": [
+        "Danh sách cầu thủ chuyển sang cột phải, thẻ to gấp đôi, ghi đủ giá, lối đá và hệ.",
+        "Vuốt dọc để cuộn danh sách, kéo ngang sang sân để nhấc người thả vào ô.",
+        "Hệ sẽ kích gọn thành dải nhỏ dưới sân, chạm một ô hệ để xem hệ đó làm gì. Nút KHẮC CHẾ nằm ngay cạnh lối đội.",
+        "Hồ sơ: biểu đồ GẶP LỐI NÀO không còn chồng chữ."
+      ]
+    },
+    {
+      "id": "1.0.25",
+      "ngay": "29/11/2026",
+      "the": "MỚI",
+      "tieu_de": "Hồ sơ thống kê của riêng bạn",
+      "hinh": "tin/ho-so.webp",
+      "dong": [
+        "Vào Giải Tứ Hùng, bấm nút XEM HỒ SƠ ngay dưới tên mình ở sảnh. Muốn coi hồ sơ người khác, chạm tên họ trên bảng xếp hạng (chỉ hiện ván hạng).",
+        "Thẻ THỐNG KÊ cho biết: hạng về đích, lối đá hay dùng, hệ hay kích, bầu hay chọn, cầu thủ hay dùng, gặp lối nào thắng bao nhiêu và xu hướng chơi.",
+        "Lần đầu mở, các ván bạn đã chơi được nạp vào hồ sơ: ván từ 22/11 có đủ đội hình, ván cũ hơn chỉ có hạng về đích.",
+        "Công tắc TẤT CẢ VÁN / CHỈ VÁN HẠNG để xem riêng ván leo rank. Mỗi thẻ có nút ? giải thích cách tính."
+      ]
+    },
+    {
+      "id": "1.0.25",
+      "ngay": "29/11/2026",
+      "the": "MỚI",
+      "tieu_de": "Kế hoạch đội kéo thả, đo khắc chế",
+      "hinh": "tin/ke-hoach.webp",
+      "dong": [
+        "Kế hoạch đội giờ kéo thả: kéo người từ danh sách thả vào ô sân, ô thủ môn hay dự bị; kéo ra khỏi sân là bỏ.",
+        "Danh sách chia cột theo giá, hệ, vị trí hay lối đá, kéo ngang để cuộn.",
+        "Bảng tóm tắt hiện lối đá của đội. Bấm XEM KHẮC CHẾ để xem lối mình khắc ai, bị ai khắc, và bấm ĐO cho máy đá thử với 5 đội chuẩn."
+      ]
+    },
+    {
+      "id": "1.0.25",
+      "ngay": "29/11/2026",
+      "the": "SỬA LỖI",
+      "tieu_de": "Chợ không còn nhảy hai lần khi đổi",
+      "hinh": "tin/sua-loi.webp",
+      "dong": [
+        "Chơi phòng, bấm đổi chợ có lúc chợ nhảy hai lần, làm lệch người trong kế hoạch đội. Giờ chợ úp thẻ chờ máy chủ xác nhận rồi mới lật, chỉ đổi một lần."
+      ]
+    },
+    {
+      "id": "1.0.24",
+      "ngay": "29/11/2026",
+      "the": "SỬA LỖI",
+      "tieu_de": "Kế hoạch đội được lưu, ô báo không che sân",
+      "hinh": "tin/sua-loi.webp",
+      "dong": [
+        "Kế hoạch đội soạn xong giờ được lưu lại. Trước bản 1.0.21, tắt game là mất hết kế hoạch.",
+        "Ô báo lúc xếp đội chuyển lên dải tiêu đề, thế chỗ dòng \"Trên sân\". Không còn che cầu thủ khi kéo thả gấp cuối giờ.",
+        "Hình trong game được nén nhẹ hơn để tải nhanh hơn trên điện thoại."
+      ]
+    },
+    {
+      "id": "1.0.23",
+      "ngay": "29/11/2026",
+      "the": "ĐỔI LUẬT",
+      "tieu_de": "Bầu Tài Đa Cấp mạnh hơn, bầu báo tin rõ ràng",
+      "hinh": "tin/bau.webp",
+      "dong": [
+        "Tài Đa Cấp giờ cộng +1 mọi chỉ số cho cả đội ra sân, kể cả thủ môn (cộng luôn cản phá) và người vãng lai.",
+        "Thẻ cầu thủ hiện sẵn số đã cộng bầu. Chọn bầu Trang Bè Phái thì thẻ ghi rõ hệ được bầu cho thêm.",
+        "8 Xỉu Chủ trúng số và Phú Ve Chai gom được đồ thì có dòng báo trên dải tiêu đề, kèm tiếng xu."
+      ]
+    },
+    {
+      "id": "1.0.18",
+      "ngay": "29/11/2026",
+      "the": "MỚI",
+      "tieu_de": "Tuyệt kỹ riêng cho ba cầu thủ mới",
+      "hinh": "tin/tuyet-ky.webp",
+      "dong": [
+        "Chú 3 Chà Cú tung Điều Ca: các cô gái áo dài bay lên sân tiếp sức cho ba đồng đội gần nhất. 3 nhịp tới đường chuyền của đội không thể bị cắt.",
+        "TM Tunkoo tung Chốt Bản Dựng: dựng bức tường bảng clapper trước khung thành, 4 nhịp tới mọi cú sút của đối thủ đều bị cản.",
+        "TM Uy Lâm tung Khoảnh Khắc Vàng: ống kính bắt trọn cú sút, cản chắc rồi phát bóng lên tuyến trên.",
+        "Ba người này giờ có hiệu ứng và cảnh cắt riêng, ngang hàng các cầu thủ siêu hiếm."
+      ]
+    }
+  ]
+}
